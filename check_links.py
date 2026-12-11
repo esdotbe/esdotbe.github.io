@@ -11,7 +11,7 @@ urllib3.disable_warnings()
 
 AGENT = os.getenv("AGENT", "Mozilla/5.0 ()")
 SKIPLIST = [
-    "https://linkedin.com",
+    "linkedin.com",
     "https://linux.die.net",
     "https://code.visualstudio.com",
     "https://dl.acm.org",
